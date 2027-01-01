@@ -2,6 +2,8 @@
 
 A local tool for comparing triangle geometry before sending a part to a slicer. Keep the source, the proposed copy and the JSON report together. No external service receives the mesh.
 
+Part of [Atlas Toolkit](https://github.com/Atlas3DSS/atlas-toolkit).
+
 ## Start
 
 Use 64-bit Python 3.12. On Windows double-click **Start.cmd**. On Linux run **./start.sh**. The first start creates a local virtual environment and installs binary dependencies. That requires access to a Python package index or configured wheelhouse. Later processing stays local. To reuse a prepared environment set ATLAS_MESH_PYTHON to its full Python executable path before launch. Do not use the Python inside a DCC application.
