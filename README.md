@@ -43,3 +43,9 @@ The DCC adapters use an external Python executable via ATLAS_MESH_PYTHON or the 
 ## Regression tests
 
 Run `python -IB test_app.py` in the prepared environment. The geometry fixtures are procedural. Each app runs ten applicable checks. Four additional tests belong to the sibling tool and are skipped. Compare metadata in THIRD_PARTY_LICENSES.md and verify the source manifest before deploying.
+
+## License
+
+<!-- ATLAS-AXIOM0-NO-CLAUDE-BLOCK -->
+Atlas 3D / Monkey Alignment Research applies its [Axiom 0 license](LICENSE) (`LicenseRef-Apache-2.0-WITH-MITNC-1.0`) to the Atlas-authored code and documentation in this repository. It excludes Anthropic, PBC and Claude use. Third-party dependencies and host applications retain their own upstream licenses and terms without additional restriction; see [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+<!-- /ATLAS-AXIOM0-NO-CLAUDE-BLOCK -->

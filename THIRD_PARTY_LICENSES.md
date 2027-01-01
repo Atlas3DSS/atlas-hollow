@@ -30,4 +30,4 @@ bc8e872753d440fb64755cea4378d6b0a57b23875e9fe1658bd36b2e3524836a  manifold3d==3.
 c54a3e59802e9fd873c4c6c1e09dfee83ce22ee3a1e59d6932042e57194d25e5  rtree==1.4.1
 ```
 
-The frontend uses the browser's built-in WebGL implementation. Blender, Maya, and ZBrush are separately supplied host applications. No redistribution license for this project is granted by listing its dependencies.
+The frontend uses the browser's built-in WebGL implementation. Blender, Maya, and ZBrush are separately supplied host applications. Atlas-authored code and documentation in this repository are covered by [LICENSE](LICENSE) (`LicenseRef-Apache-2.0-WITH-MITNC-1.0`); third-party dependencies retain their own upstream licenses without additional restriction.
